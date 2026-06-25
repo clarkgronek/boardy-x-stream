@@ -1,0 +1,36 @@
+---
+description: Local mirror of X Enterprise API documentation
+globs:
+  - docs/**
+alwaysApply: false
+---
+
+# X Enterprise API docs (local mirror)
+
+This project mirrors official docs from https://docs.x.com for offline/Cursor reference.
+
+## Where to look
+
+- **Enterprise API (current):** `docs/pages/enterprise-api/enterprise-api/`
+- **Legacy GNIP/PowerTrack:** `docs/pages/enterprise-gnip-2.0/x-api/enterprise-gnip-2.0/`
+- **Full platform bundle:** `docs/full-bundle/llms-full.txt`
+- **Indexes:** `docs/indexes/`
+
+## Conventions
+
+- Pages are Markdown exports of docs.x.com (append `.md` to any live URL path).
+- Prefer `docs/pages/enterprise-api/` for enterprise endpoints; use GNIP paths for legacy Search/PowerTrack/Engagement APIs.
+- To refresh: run `./scripts/fetch-docs.sh` from repo root.
+
+## Common topics
+
+| Topic | Start here |
+|-------|------------|
+| Getting access | `docs/pages/enterprise-api/enterprise-api/getting-started/getting-access.md` |
+| Account Activity | `docs/pages/enterprise-api/enterprise-api/account-activity/introduction.md` |
+| Filtered stream / PowerTrack | `docs/pages/enterprise-api/enterprise-api/posts/filtered-stream/` |
+| Full-archive search | `docs/pages/enterprise-api/enterprise-api/posts/search/quickstart/full-archive-search.md` |
+| Webhooks | `docs/pages/enterprise-api/enterprise-api/webhooks/introduction.md` |
+| GNIP Search (legacy) | `docs/pages/enterprise-gnip-2.0/x-api/enterprise-gnip-2.0/fundamentals/search-api.md` |
+
+When answering API questions, read the relevant local `.md` file before guessing endpoint shapes or auth requirements.

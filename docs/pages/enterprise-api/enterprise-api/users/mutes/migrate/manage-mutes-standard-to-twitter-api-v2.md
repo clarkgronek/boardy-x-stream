@@ -1,0 +1,57 @@
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.x.com/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Manage mutes
+
+> If you have been working with the standard v1.1 POST mutes/users/create and POST. Reference for the Enterprise X API tier covering migrate.
+
+export const Button = ({href, children}) => {
+  return <div className="not-prose group">
+    <a href={href}>
+      <button className="flex items-center space-x-2.5 py-1 px-4 bg-primary-dark dark:bg-white text-white dark:text-gray-950 rounded-full group-hover:opacity-[0.9] font-medium">
+        <span>
+          {children}
+        </span>
+        <svg width="3" height="24" viewBox="0 -9 3 24" class="h-6 rotate-0 overflow-visible"><path d="M0 0L3 3L0 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </button>
+    </a>
+  </div>;
+};
+
+### Manage mutes: Standard v1.1 compared to X API v2
+
+If you have been working with the standard v1.1 [POST mutes/users/create](https://developer.x.com/en/docs/twitter-api/v1/accounts-and-users/mute-block-report-users/api-reference/post-mutes-users-create) and [POST mutes/users/destroy](https://developer.x.com/en/docs/twitter-api/v1/accounts-and-users/mute-block-report-users/api-reference/post-mutes-users-destroy) endpoints, the goal of this guide is to help you understand the similarities and differences between the standard v1.1 and X API v2 manage mutes endpoints.
+
+* **Similarities**
+  * OAuth 1.0a User Context
+* **Differences**
+  * Endpoint URLs
+  * App and Project requirements
+  * HTTP methods
+  * Request parameters
+
+#### Similarities
+
+**OAuth 1.0a User Context authentication method**
+
+Both the endpoint versions support [OAuth 1.0a User Context](https://developer.x.com/content/developer-twitter/resources/fundamentals/authentication). Therefore, if you were previously using one of the standard v1.1 manage mutes endpoints, you can continue using the same authentication method if you migrate to the X API v2 version.
+
+#### Differences
+
+**Endpoint URLs**
+
+* Standard v1.1 endpoints:
+  * POST [https://api.x.com/1.1/mutes/users/create.json](https://api.x.com/1.1/mutes/users/create.json)
+    (mute a user)
+  * POST [https://api.x.com/1.1/mutes/users/destroy.json](https://api.x.com/1.1/mutes/users/destroy.json)
+    (unmute a user)
+* X API v2 endpoint:
+  * POST [https://api.x.com/2/users/:id/muting](https://api.x.com/2/users/:id/muting)
+    (mute a user)
+  * DELETE [https://api.x.com/2/users/:source\\\_user\\\_id/muting/:target\\\_user\\\_id](https://api.x.com/2/users/:source\\_user\\_id/muting/:target\\_user\\_id)
+    (unmute a user)
+
+**App and Project requirements**
+
+The X API v2 endpoints require that you use credentials from a [developer App](/resources/fundamentals/developer-apps) that is associated with a \[Project
