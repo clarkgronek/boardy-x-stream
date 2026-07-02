@@ -1,0 +1,103 @@
+
+[batch 1] Syncing 500 username(s) (12034 pending total)...
+Added 496 rule(s). Invalid skipped: 4.
+Remaining pending: 11534 | On stream: 11418
+
+[batch 2] Syncing 500 username(s) (11534 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 11034 | On stream: 11916
+
+[batch 3] Syncing 500 username(s) (11034 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 10534 | On stream: 12414
+
+[batch 4] Syncing 500 username(s) (10534 pending total)...
+Added 497 rule(s). Invalid skipped: 3.
+Remaining pending: 10034 | On stream: 12911
+
+[batch 5] Syncing 500 username(s) (10034 pending total)...
+Added 499 rule(s). Invalid skipped: 1.
+Remaining pending: 9534 | On stream: 13410
+
+[batch 6] Syncing 500 username(s) (9534 pending total)...
+Added 495 rule(s). Invalid skipped: 5.
+Remaining pending: 9034 | On stream: 13905
+
+[batch 7] Syncing 500 username(s) (9034 pending total)...
+Added 500 rule(s). Invalid skipped: 0.
+Remaining pending: 8534 | On stream: 14405
+
+[batch 8] Syncing 500 username(s) (8534 pending total)...
+Added 499 rule(s). Invalid skipped: 1.
+Remaining pending: 8034 | On stream: 14904
+
+[batch 9] Syncing 500 username(s) (8034 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 7534 | On stream: 15402
+
+[batch 10] Syncing 500 username(s) (7534 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 7034 | On stream: 15900
+
+[batch 11] Syncing 500 username(s) (7034 pending total)...
+Added 496 rule(s). Invalid skipped: 4.
+Remaining pending: 6534 | On stream: 16396
+
+[batch 12] Syncing 500 username(s) (6534 pending total)...
+Added 497 rule(s). Invalid skipped: 3.
+Remaining pending: 6034 | On stream: 16893
+
+[batch 13] Syncing 500 username(s) (6034 pending total)...
+Added 499 rule(s). Invalid skipped: 1.
+Remaining pending: 5534 | On stream: 17392
+
+[batch 14] Syncing 500 username(s) (5534 pending total)...
+Added 499 rule(s). Invalid skipped: 1.
+Remaining pending: 5034 | On stream: 17891
+
+[batch 15] Syncing 500 username(s) (5034 pending total)...
+Added 496 rule(s). Invalid skipped: 4.
+Remaining pending: 4534 | On stream: 18387
+
+[batch 16] Syncing 500 username(s) (4534 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 4034 | On stream: 18885
+
+[batch 17] Syncing 500 username(s) (4034 pending total)...
+Added 499 rule(s). Invalid skipped: 1.
+Remaining pending: 3534 | On stream: 19384
+
+[batch 18] Syncing 500 username(s) (3534 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 3034 | On stream: 19882
+
+[batch 19] Syncing 500 username(s) (3034 pending total)...
+Added 497 rule(s). Invalid skipped: 3.
+Remaining pending: 2534 | On stream: 20379
+
+[batch 20] Syncing 500 username(s) (2534 pending total)...
+Added 500 rule(s). Invalid skipped: 0.
+Remaining pending: 2034 | On stream: 20879
+
+[batch 21] Syncing 500 username(s) (2034 pending total)...
+Added 496 rule(s). Invalid skipped: 4.
+Remaining pending: 1534 | On stream: 21375
+
+[batch 22] Syncing 500 username(s) (1534 pending total)...
+Added 496 rule(s). Invalid skipped: 4.
+Remaining pending: 1034 | On stream: 21871
+
+[batch 23] Syncing 500 username(s) (1034 pending total)...
+Added 496 rule(s). Invalid skipped: 4.
+Remaining pending: 534 | On stream: 22367
+
+[batch 24] Syncing 500 username(s) (534 pending total)...
+Added 498 rule(s). Invalid skipped: 2.
+Remaining pending: 34 | On stream: 22865
+
+[batch 25] Syncing 34 username(s) (34 pending total)...
+Added 34 rule(s). Invalid skipped: 0.
+Remaining pending: 0 | On stream: 22899
+
+Sync complete. Added 11977 rule(s) across 25 batch(es). Skipped 57 invalid username(s).
+On stream: 22899 | Invalid: 644

@@ -1,0 +1,118 @@
+{
+  "generated_at": 1783023702,
+  "source_usernames_total": 22899,
+  "resolved_user_count": 22896,
+  "processed_user_count": 22896,
+  "stats": {
+    "users_processed": 22896,
+    "users_no_posts": 469,
+    "users_failed": 469,
+    "tweets_scanned": 1838708,
+    "reply_events": 650728,
+    "retweet_events": 429052
+  },
+  "top_reply_targets": [
+    {
+      "user_id": "44196397",
+      "username": "elonmusk",
+      "count": 3314
+    },
+    {
+      "user_id": "1577241403",
+      "username": "levelsio",
+      "count": 2142
+    },
+    {
+      "user_id": "113130846",
+      "username": "ycombinator",
+      "count": 1889
+    },
+    {
+      "user_id": "183749519",
+      "username": "paulg",
+      "count": 1591
+    },
+    {
+      "user_id": "11768582",
+      "username": "garrytan",
+      "count": 1468
+    },
+    {
+      "user_id": "3840",
+      "username": "Jason",
+      "count": 1116
+    },
+    {
+      "user_id": "2311987360",
+      "username": "marclou",
+      "count": 1107
+    },
+    {
+      "user_id": "1720665183188922368",
+      "username": "grok",
+      "count": 1038
+    },
+    {
+      "user_id": "1605",
+      "username": "sama",
+      "count": 976
+    },
+    {
+      "user_id": "786375418685165568",
+      "username": "theo",
+      "count": 938
+    }
+  ],
+  "top_retweet_targets": [
+    {
+      "user_id": "44196397",
+      "username": "elonmusk",
+      "count": 2674
+    },
+    {
+      "user_id": "113130846",
+      "username": "ycombinator",
+      "count": 2281
+    },
+    {
+      "user_id": "183749519",
+      "username": "paulg",
+      "count": 1818
+    },
+    {
+      "user_id": "11768582",
+      "username": "garrytan",
+      "count": 1346
+    },
+    {
+      "user_id": "745273",
+      "username": "naval",
+      "count": 969
+    },
+    {
+      "user_id": "1605",
+      "username": "sama",
+      "count": 864
+    },
+    {
+      "user_id": "1146329871418843136",
+      "username": "vonderleyen",
+      "count": 811
+    },
+    {
+      "user_id": "33836629",
+      "username": "karpathy",
+      "count": 706
+    },
+    {
+      "user_id": "816653",
+      "username": "TechCrunch",
+      "count": 666
+    },
+    {
+      "user_id": "157981564",
+      "username": "EU_Commission",
+      "count": 603
+    }
+  ]
+}

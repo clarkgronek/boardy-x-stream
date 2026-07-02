@@ -1,0 +1,120 @@
+{
+  "generated_at": 1783021833,
+  "source_file": "/Users/clarkgronek/Projects/x-enterprise-api-docs/stream/usernames/on-stream.txt",
+  "source_user_count": 22899,
+  "resolved_user_count": 22896,
+  "processed_user_count": 14338,
+  "stats": {
+    "users_with_id": 22896,
+    "users_processed": 14338,
+    "users_no_posts": 258,
+    "users_failed": 294,
+    "tweets_scanned": 1177438,
+    "reply_events": 373317,
+    "retweet_events": 268378
+  },
+  "top_reply_targets": [
+    {
+      "user_id": "44196397",
+      "username": "elonmusk",
+      "count": 1761
+    },
+    {
+      "user_id": "1577241403",
+      "username": "levelsio",
+      "count": 1276
+    },
+    {
+      "user_id": "113130846",
+      "username": "ycombinator",
+      "count": 1228
+    },
+    {
+      "user_id": "183749519",
+      "username": "paulg",
+      "count": 982
+    },
+    {
+      "user_id": "11768582",
+      "username": "garrytan",
+      "count": 894
+    },
+    {
+      "user_id": "2311987360",
+      "username": "marclou",
+      "count": 636
+    },
+    {
+      "user_id": "3840",
+      "username": "Jason",
+      "count": 626
+    },
+    {
+      "user_id": "1720665183188922368",
+      "username": "grok",
+      "count": 618
+    },
+    {
+      "user_id": "786375418685165568",
+      "username": "theo",
+      "count": 611
+    },
+    {
+      "user_id": "1605",
+      "username": "sama",
+      "count": 575
+    }
+  ],
+  "top_retweet_targets": [
+    {
+      "user_id": "44196397",
+      "username": "elonmusk",
+      "count": 1638
+    },
+    {
+      "user_id": "113130846",
+      "username": "ycombinator",
+      "count": 1617
+    },
+    {
+      "user_id": "183749519",
+      "username": "paulg",
+      "count": 1280
+    },
+    {
+      "user_id": "11768582",
+      "username": "garrytan",
+      "count": 965
+    },
+    {
+      "user_id": "745273",
+      "username": "naval",
+      "count": 673
+    },
+    {
+      "user_id": "1605",
+      "username": "sama",
+      "count": 609
+    },
+    {
+      "user_id": "33836629",
+      "username": "karpathy",
+      "count": 524
+    },
+    {
+      "user_id": "816653",
+      "username": "TechCrunch",
+      "count": 455
+    },
+    {
+      "user_id": "914061",
+      "username": "levie",
+      "count": 394
+    },
+    {
+      "user_id": "5943622",
+      "username": "pmarca",
+      "count": 347
+    }
+  ]
+}
